@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9586026964e58423ea712c4d70e63f58, type: 3}
+  m_Name: SO_Prod_Wheat
+  m_EditorClassIdentifier: EcoFarm.Runtime::EcoFarm.ProductSO
+  id: prod_wheat
+  displayNameTr: "Bu\u011Fday"
+  category: 0
+  icon: {fileID: 0}
+  carriedPropPrefab: {fileID: 7453026935390990978, guid: c32c07f61fe314b3da7e505fa9a0c051, type: 3}
+  baseMarketPrice: 5
+  baseCycleSeconds: 3
+  xpOnDeliver: 2
+  inputProduct: {fileID: 0}
+  inputAmount: 0

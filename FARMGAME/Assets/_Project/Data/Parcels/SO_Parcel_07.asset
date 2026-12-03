@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85ec5e20a4df649739837ab11270e8f0, type: 3}
+  m_Name: SO_Parcel_07
+  m_EditorClassIdentifier: EcoFarm.Runtime::EcoFarm.ParcelSO
+  parcelIndex: 7
+  parcelNameTr: "Ta\u015F Damar\u0131 #2 & Tarla"
+  unlockCostCash: 2400
+  requiredEra: 1
+  obstacleCount: 8
+  totalStoneFromObstacles: 24
+  unlocksStoneQuarry: 1
+  unlockedBuildings:
+  - {fileID: 11400000, guid: 3c62752b90a1a4eb68aeb8c5ddfda369, type: 2}
+  - {fileID: 11400000, guid: 97341ca281f924d0f99f9815c8894d96, type: 2}

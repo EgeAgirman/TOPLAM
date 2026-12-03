@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 973ecf94da2fd406d84a2b8f09fc6201, type: 3}
+  m_Name: SO_Stone_08
+  m_EditorClassIdentifier: EcoFarm.Runtime::EcoFarm.StoneShopItemSO
+  id: stone_smart_eco
+  titleTr: "Ak\u0131ll\u0131 Eko-Y\xF6netim"
+  descriptionTr: "\xC7evrimd\u0131\u015F\u0131 ta\u015Fma nakit oran\u0131 %40 -> %65"
+  icon: {fileID: 0}
+  stoneCost: 300
+  perkType: 7
+  bonusValue: 0.65
+  requiredEra: 3

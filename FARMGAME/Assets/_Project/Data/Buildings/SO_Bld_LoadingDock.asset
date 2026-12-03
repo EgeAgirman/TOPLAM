@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b3dc34c971444d3f9d2758d4cc4c954, type: 3}
+  m_Name: SO_Bld_LoadingDock
+  m_EditorClassIdentifier: EcoFarm.Runtime::EcoFarm.BuildingSO
+  id: bld_dock
+  displayNameTr: "Y\xFCkleme Alan\u0131"
+  type: 9
+  era1Prefab: {fileID: 787443802813492097, guid: c425662b8a3614838949bfa05020dd55, type: 3}
+  era2Prefab: {fileID: 0}
+  era3Prefab: {fileID: 0}
+  producedProduct: {fileID: 0}
+  baseUpgradeCost: 120
+  costGrowthRate: 1.22
+  outputPerLevelBonus: 0.2
+  maxLevel: 25

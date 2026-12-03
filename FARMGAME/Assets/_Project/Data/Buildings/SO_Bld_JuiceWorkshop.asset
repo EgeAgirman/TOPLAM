@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b3dc34c971444d3f9d2758d4cc4c954, type: 3}
+  m_Name: SO_Bld_JuiceWorkshop
+  m_EditorClassIdentifier: EcoFarm.Runtime::EcoFarm.BuildingSO
+  id: bld_juice
+  displayNameTr: "Organik \u0130\xE7ecek At\xF6lyesi"
+  type: 6
+  era1Prefab: {fileID: 0}
+  era2Prefab: {fileID: 0}
+  era3Prefab: {fileID: 0}
+  producedProduct: {fileID: 11400000, guid: 8eae6810990374c37bcca373a2c4e3c6, type: 2}
+  baseUpgradeCost: 1100
+  costGrowthRate: 1.22
+  outputPerLevelBonus: 0.2
+  maxLevel: 25

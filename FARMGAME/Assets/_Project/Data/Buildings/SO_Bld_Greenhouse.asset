@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b3dc34c971444d3f9d2758d4cc4c954, type: 3}
+  m_Name: SO_Bld_Greenhouse
+  m_EditorClassIdentifier: EcoFarm.Runtime::EcoFarm.BuildingSO
+  id: bld_greenhouse
+  displayNameTr: Organik Sera
+  type: 5
+  era1Prefab: {fileID: 4345428642246470388, guid: 6417b185ed6e4477181a6244d5477e49, type: 3}
+  era2Prefab: {fileID: 0}
+  era3Prefab: {fileID: 0}
+  producedProduct: {fileID: 11400000, guid: 6cf0dce59422f4193bb1f97d8efe4432, type: 2}
+  baseUpgradeCost: 650
+  costGrowthRate: 1.22
+  outputPerLevelBonus: 0.2
+  maxLevel: 25

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9586026964e58423ea712c4d70e63f58, type: 3}
+  m_Name: SO_Prod_Bread
+  m_EditorClassIdentifier: EcoFarm.Runtime::EcoFarm.ProductSO
+  id: prod_bread
+  displayNameTr: Ekmek
+  category: 1
+  icon: {fileID: 0}
+  carriedPropPrefab: {fileID: 8865695948935805005, guid: c5d4e99e2203041e0a79bee24541ec99, type: 3}
+  baseMarketPrice: 52
+  baseCycleSeconds: 7
+  xpOnDeliver: 16
+  inputProduct: {fileID: 11400000, guid: 20e9e5658e57e464eac3b2086a313733, type: 2}
+  inputAmount: 2

@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb637a7fc3dc8485aa9bb8d49f2f78c5, type: 3}
+  m_Name: GameDatabaseSO
+  m_EditorClassIdentifier: EcoFarm.Runtime::EcoFarm.GameDatabaseSO
+  balance: {fileID: 11400000, guid: d7495faf26d1d4191adfd20a2ab89d21, type: 2}
+  products:
+  - {fileID: 11400000, guid: b74b9da09d0c24a55b1f2b8dab1ac6e3, type: 2}
+  - {fileID: 11400000, guid: 20e9e5658e57e464eac3b2086a313733, type: 2}
+  - {fileID: 11400000, guid: 361b543807cb442eb8e9e626fcbb5af4, type: 2}
+  - {fileID: 11400000, guid: 6cf0dce59422f4193bb1f97d8efe4432, type: 2}
+  - {fileID: 11400000, guid: 8eae6810990374c37bcca373a2c4e3c6, type: 2}
+  buildings:
+  - {fileID: 11400000, guid: 227c0190fb5a342d5b262c836338374f, type: 2}
+  - {fileID: 11400000, guid: c139698fc70144f328697e05cae4691c, type: 2}
+  - {fileID: 11400000, guid: 97341ca281f924d0f99f9815c8894d96, type: 2}
+  - {fileID: 11400000, guid: 384b16516702149f09ad29b0b579c0eb, type: 2}
+  - {fileID: 11400000, guid: c0c0fb233bee543f2a9f1bc73eafc447, type: 2}
+  - {fileID: 11400000, guid: 411dd465a5ce0439da97afbf55cd1647, type: 2}
+  - {fileID: 11400000, guid: 35c2b8ff9a4df47928bed98a25ce32e3, type: 2}
+  - {fileID: 11400000, guid: d9f375dc477ba43b79561c2ed8072a2b, type: 2}
+  - {fileID: 11400000, guid: a21ae36bdbf914015a80caca354a8cb9, type: 2}
+  - {fileID: 11400000, guid: 643b805a39e654b7388291ad9ac841f8, type: 2}
+  - {fileID: 11400000, guid: 3c62752b90a1a4eb68aeb8c5ddfda369, type: 2}
+  parcels:
+  - {fileID: 11400000, guid: 39af02823f0ec4d14a24df5f647e636f, type: 2}
+  - {fileID: 11400000, guid: 4de2aa16901d74a86a37b3004ae7f172, type: 2}
+  - {fileID: 11400000, guid: 7699c266fd1994b4687c44ccb6ee0bc5, type: 2}
+  - {fileID: 11400000, guid: 384c998438f8c45b1b2a768adbc25a5e, type: 2}
+  - {fileID: 11400000, guid: a06166f416645403aa486b5d152454f9, type: 2}
+  - {fileID: 11400000, guid: 4c988b57fbfaa47359ac694ee99432f6, type: 2}
+  - {fileID: 11400000, guid: 54bb800f95e0340c2a2c076c531fc63d, type: 2}
+  - {fileID: 11400000, guid: b22f8fe19d10b4ded82db0ead9ed782b, type: 2}
+  stoneShopItems:
+  - {fileID: 11400000, guid: c8ddc3e7f62944f60bc572186256b9d3, type: 2}
+  - {fileID: 11400000, guid: f5c9bc17e165b40d69e230dc2781e84a, type: 2}
+  - {fileID: 11400000, guid: bcfdcecdc49814fa5aa26fe421ae7390, type: 2}
+  - {fileID: 11400000, guid: 0fa6bc233d7b64ea79ac761a4a5afb33, type: 2}
+  - {fileID: 11400000, guid: 48581031a11624f0796ef00374c15bb8, type: 2}
+  - {fileID: 11400000, guid: 211b8b16bdd19405f90a97f8a9479411, type: 2}
+  - {fileID: 11400000, guid: ade29b77e56ba490db168bb72f863f1c, type: 2}
+  - {fileID: 11400000, guid: a9db0fb8a37a14f75b68cbba6008a3f8, type: 2}
+  boostPackages:
+  - {fileID: 11400000, guid: 0abe17008b4314e61ba9755e40622b70, type: 2}
+  - {fileID: 11400000, guid: 14870e878f3bf45ab8f397f1af0ddb3d, type: 2}
+  - {fileID: 11400000, guid: e01f2bde1b97440aab6660767d1699e3, type: 2}
+  - {fileID: 11400000, guid: a0b567e4d0915455eb69fc342bc641e1, type: 2}
+  - {fileID: 11400000, guid: c8d3e8dcc0d5c4e539bdd09aab5f4047, type: 2}
+  - {fileID: 11400000, guid: 826fc7ea7e40d46dcb33aaf64e451404, type: 2}
+  - {fileID: 11400000, guid: e4002df4e42c34b599806a3299eff3fb, type: 2}
+  - {fileID: 11400000, guid: 46e8456f47f6e4863b69f5f5aaa05b0f, type: 2}
+  quests: []

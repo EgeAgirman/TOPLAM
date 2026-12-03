@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 973ecf94da2fd406d84a2b8f09fc6201, type: 3}
+  m_Name: SO_Stone_04
+  m_EditorClassIdentifier: EcoFarm.Runtime::EcoFarm.StoneShopItemSO
+  id: stone_smart_water
+  titleTr: "Ak\u0131ll\u0131 Sulama Sistemi"
+  descriptionTr: "B\xFCy\xFCme s\xFCresi kal\u0131c\u0131 -%20"
+  icon: {fileID: 0}
+  stoneCost: 60
+  perkType: 3
+  bonusValue: 0.2
+  requiredEra: 2
